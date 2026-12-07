@@ -18,8 +18,6 @@ The notebook compares logistic regression, random forest, and histogram-based gr
 
 ## Repository structure
 - `notebooks/`: analysis notebook and model code.
-- `results/`: exported model metrics and figures (add after running the notebook).
-- `paper/`: final manuscript (add the final PDF when ready).
 - `DATA.md`: data sources, files, and variable definitions.
 - `requirements.txt`: Python dependencies.
 
