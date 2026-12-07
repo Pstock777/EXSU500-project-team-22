@@ -24,8 +24,7 @@ The notebook compares logistic regression, random forest, and histogram-based gr
 ## Reproducing the analysis
 1. Install packages listed in `requirements.txt`.
 2. Open `notebooks/NHANES_Depression_Colab_Fresh.ipynb` in Jupyter or Google Colab.
-3. Run the notebook from top to bottom. It downloads NHANES XPT files directly from CDC and generates evaluation tables and figures in the working directory.
-4. Move generated CSV and PNG outputs into `results/` before committing them.
+4. Run the notebook from top to bottom. It downloads the NHANES data directly from CDC and generates evaluation tables and figures in the working directory.
 
 ## Interpretation note
 The outcome is a PHQ-9 symptom threshold and should not be described as a clinical diagnosis of depression. The notebook's bootstrap confidence intervals are ordinary row-bootstrap intervals, not NHANES survey-design-adjusted estimates. Results should be interpreted as model performance in this analytic sample, not as survey-weighted population estimates.
